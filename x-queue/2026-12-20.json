@@ -1,0 +1,32 @@
+[
+ {
+  "slot": "MANGA",
+  "post_at": "2026-12-20T01:01:00+00:00",
+  "video_url": "https://raw.githubusercontent.com/kmol44887-crypto/dublyx-media/main/videos/2026-12-19/manga_can_you_read_japanese.mp4",
+  "text": "Can you read Japanese? You don't have to 📖\nOne manga page, every speech bubble translated to English by AI.\n\nAI demo · Original manga art\n#manga #mangatranslation"
+ },
+ {
+  "slot": "DUB",
+  "post_at": "2026-12-20T01:07:00+00:00",
+  "video_url": "https://raw.githubusercontent.com/kmol44887-crypto/dublyx-media/main/videos/2026-12-19/dub_guess_the_language.mp4",
+  "text": "Guess the original language 🎧 Spanish or English?\nThe answer is at second 4. Real AI dub, voice picked from a list.\n\nAI demo · Film clip: Library of Congress\n#AIdubbing"
+ },
+ {
+  "slot": "GENERAL",
+  "post_at": "2026-12-20T01:13:00+00:00",
+  "video_url": "https://raw.githubusercontent.com/kmol44887-crypto/dublyx-media/main/videos/2026-12-19/general_podcast_in_spanish.mp4",
+  "text": "Your podcast in Spanish? Press play 🎙️\nA real Spanish AI dub of an English audio clip. Works for video and audio files.\n\nAI demo · Audio from a Library of Congress film\n#podcast #AI"
+ },
+ {
+  "slot": "SUBS",
+  "post_at": "2026-12-20T01:19:00+00:00",
+  "video_url": "https://raw.githubusercontent.com/kmol44887-crypto/dublyx-media/main/videos/2026-12-19/subs_spanish_on_screen.mp4",
+  "text": "Spanish subtitles, right on screen 🎬\nEnglish audio, AI-made Spanish subtitles. Two SRT files or burned into the MP4.\n\nAI demo · Film clip: Library of Congress\n#subtitles"
+ },
+ {
+  "slot": "DOCS",
+  "post_at": "2026-12-20T01:25:00+00:00",
+  "video_url": "https://raw.githubusercontent.com/kmol44887-crypto/dublyx-media/main/videos/2026-12-19/docs_spot_the_difference.mp4",
+  "text": "Spot the difference 👀 Only the language changed.\nAn English Word report, now in Spanish, headings and lists in place.\n\nAI demo · Sample document\n#translation"
+ }
+]
