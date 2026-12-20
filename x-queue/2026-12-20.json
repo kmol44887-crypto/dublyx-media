@@ -28,5 +28,35 @@
   "post_at": "2026-12-20T01:25:00+00:00",
   "video_url": "https://raw.githubusercontent.com/kmol44887-crypto/dublyx-media/main/videos/2026-12-19/docs_spot_the_difference.mp4",
   "text": "Spot the difference 👀 Only the language changed.\nAn English Word report, now in Spanish, headings and lists in place.\n\nAI demo · Sample document\n#translation"
+ },
+ {
+  "slot": "MANGA",
+  "post_at": "2026-12-20T21:01:00+00:00",
+  "video_url": "https://raw.githubusercontent.com/kmol44887-crypto/dublyx-media/main/videos/2026-12-20/manga_comment_reply_drawings.mp4",
+  "text": "\"Does it change the drawings?\" 🎨\nNope. Same panel, same art. Only the speech bubbles switch from Japanese to English.\n\nAI demo · Original manga art\n#manga #mangatranslation"
+ },
+ {
+  "slot": "DUB",
+  "post_at": "2026-12-20T21:07:00+00:00",
+  "video_url": "https://raw.githubusercontent.com/kmol44887-crypto/dublyx-media/main/videos/2026-12-20/dub_timer_challenge.mp4",
+  "text": "3-second challenge ⏱️ Can you understand it?\nThe Spanish voice is an AI dub. The original film speaks English.\n\nAI demo · Film clip: Library of Congress\n#AIdubbing"
+ },
+ {
+  "slot": "GENERAL",
+  "post_at": "2026-12-20T21:13:00+00:00",
+  "video_url": "https://raw.githubusercontent.com/kmol44887-crypto/dublyx-media/main/videos/2026-12-20/general_fast_list_three_things.mp4",
+  "text": "3 things one tool translates ✅\nA manga page. A Word report. A video with subtitles. All real results.\n\nAI demo · Film clip: Library of Congress\n#AItools"
+ },
+ {
+  "slot": "SUBS",
+  "post_at": "2026-12-20T21:19:00+00:00",
+  "video_url": "https://raw.githubusercontent.com/kmol44887-crypto/dublyx-media/main/videos/2026-12-20/subs_mistake_then_fix.mp4",
+  "text": "Mistake: no subtitles 🔇 Fix: Spanish subtitles from the same upload.\nTwo SRT files, or burned in.\n\nAI demo · Film clip: Library of Congress\n#subtitles"
+ },
+ {
+  "slot": "DOCS",
+  "post_at": "2026-12-20T21:25:00+00:00",
+  "video_url": "https://raw.githubusercontent.com/kmol44887-crypto/dublyx-media/main/videos/2026-12-20/docs_meme_this_town.mp4",
+  "text": "In this town everyone waits for a translator… except me 😌\nEnglish Word report in, Spanish report out. Same layout.\n\nAI demo · Sample document\n#translation"
  }
 ]
