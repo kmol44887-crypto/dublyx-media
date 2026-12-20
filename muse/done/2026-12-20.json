@@ -1,1 +1,22 @@
-{"id": "test", "parts": 1, "sha256": "b8d2c6e3bd701e1ba279147353dfddcc87615cb866d28df677a0a9bc296058f3", "status": "ok"}
+[
+  {
+    "id": "test",
+    "parts": 1,
+    "sha256": "b8d2c6e3bd701e1ba279147353dfddcc87615cb866d28df677a0a9bc296058f3",
+    "status": "ok"
+  },
+  {
+    "id": "manga-story",
+    "parts": 5,
+    "sha256": "008c4ea0d3303440f7f2ffb5e8a0468fb60daa3d7ce0e46518fc924b4462cc75",
+    "status": "ok",
+    "note": "image-based version; generated video unavailable in region"
+  },
+  {
+    "id": "dub-story",
+    "parts": 7,
+    "sha256": "65d4b274ad8428766454a6ded8968f05207f5a434ffe79fcbd398f61e4e017e9",
+    "status": "ok",
+    "note": "image-based version; generated video unavailable in region"
+  }
+]
