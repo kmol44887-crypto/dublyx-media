@@ -1,0 +1,62 @@
+[
+  {
+    "slot": "MANGA",
+    "post_at": "2026-12-22T01:01:00+00:00",
+    "video_url": "https://raw.githubusercontent.com/kmol44887-crypto/dublyx-media/main/videos/2026-12-21/manga_comment_reply_whole_page.mp4",
+    "text": "\"Whole page, or one bubble at a time?\" 💬\nThe whole page. Japanese to English, one upload.\nAI demo · Original manga art #mangatranslation"
+  },
+  {
+    "slot": "DUB",
+    "post_at": "2026-12-22T01:07:00+00:00",
+    "video_url": "https://raw.githubusercontent.com/kmol44887-crypto/dublyx-media/main/videos/2026-12-21/dub_rate_the_ai_voice.mp4",
+    "text": "Rate this Spanish AI voice from 1 to 10 🎚️\nA 1945 English film, dubbed.\nAI demo · Film clip: Library of Congress #AIvoice"
+  },
+  {
+    "slot": "GENERAL",
+    "post_at": "2026-12-22T01:13:00+00:00",
+    "video_url": "https://raw.githubusercontent.com/kmol44887-crypto/dublyx-media/main/videos/2026-12-21/general_combined_school_report_and_video.mp4",
+    "text": "Half the families read Spanish 🏫\nReport → Spanish. Video → Spanish subtitles. One tool.\nAI demo · Film clip: Library of Congress #edtech"
+  },
+  {
+    "slot": "SUBS",
+    "post_at": "2026-12-22T01:19:00+00:00",
+    "video_url": "https://raw.githubusercontent.com/kmol44887-crypto/dublyx-media/main/videos/2026-12-21/subs_sound_off_test.mp4",
+    "text": "Sound off 🔇 Still clear?\nSpanish subtitles carry every line of this 1945 film.\nAI demo · Film clip: Library of Congress #captions"
+  },
+  {
+    "slot": "DOCS",
+    "post_at": "2026-12-22T01:25:00+00:00",
+    "video_url": "https://raw.githubusercontent.com/kmol44887-crypto/dublyx-media/main/videos/2026-12-21/docs_file_unboxing.mp4",
+    "text": "Unboxing a report that came back in Spanish 📂\nSame layout, every section.\nAI demo · Sample document #translation"
+  },
+  {
+    "slot": "MANGA",
+    "post_at": "2026-12-22T04:01:00+00:00",
+    "video_url": "https://raw.githubusercontent.com/kmol44887-crypto/dublyx-media/main/videos/2026-12-21/manga_quiz_left_or_right.mp4",
+    "text": "Quiz 🤔 Who says \"Don't worry\"? Left or right?\nThe panel was Japanese. Now it's English.\nAI demo · Original manga art #manga"
+  },
+  {
+    "slot": "DUB",
+    "post_at": "2026-12-22T04:07:00+00:00",
+    "video_url": "https://raw.githubusercontent.com/kmol44887-crypto/dublyx-media/main/videos/2026-12-21/dub_wait_for_the_switch.mp4",
+    "text": "Wait for the switch ⏳ English… then the same line in Spanish.\nAI demo · Film clip: Library of Congress #dubbing"
+  },
+  {
+    "slot": "GENERAL",
+    "post_at": "2026-12-22T04:13:00+00:00",
+    "video_url": "https://raw.githubusercontent.com/kmol44887-crypto/dublyx-media/main/videos/2026-12-21/general_series_day1_manga_letter.mp4",
+    "text": "One translation a day 📅 Day 1: a letter in a Japanese manga.\n\"Thank you. I'll come to see you.\"\nAI demo · Original manga art #manga"
+  },
+  {
+    "slot": "SUBS",
+    "post_at": "2026-12-22T04:19:00+00:00",
+    "video_url": "https://raw.githubusercontent.com/kmol44887-crypto/dublyx-media/main/videos/2026-12-21/subs_teacher_tip_old_film.mp4",
+    "text": "Teacher tip 🍎 Spanish subtitles on a public-domain film = real dialogue for class.\nAI demo · Film clip: Library of Congress #teachers"
+  },
+  {
+    "slot": "DOCS",
+    "post_at": "2026-12-22T04:25:00+00:00",
+    "video_url": "https://raw.githubusercontent.com/kmol44887-crypto/dublyx-media/main/videos/2026-12-21/docs_story_nonprofit_donor.mp4",
+    "text": "Our supporter reads Spanish 💛 So the yearly report does too, same layout.\nAI demo · Sample document #nonprofit"
+  }
+]
