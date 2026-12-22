@@ -58,5 +58,29 @@
     "post_at": "2026-12-22T04:25:00+00:00",
     "video_url": "https://raw.githubusercontent.com/kmol44887-crypto/dublyx-media/main/videos/2026-12-21/docs_story_nonprofit_donor.mp4",
     "text": "Our supporter reads Spanish 💛 So the yearly report does too, same layout.\nAI demo · Sample document #nonprofit"
+  },
+  {
+    "slot": "MANGA",
+    "post_at": "2026-12-22T14:31:00+00:00",
+    "video_url": "https://raw.githubusercontent.com/kmol44887-crypto/dublyx-media/main/videos/2026-12-22/manga_sound_of_silence.mp4",
+    "text": "Manga has a sound effect for total silence: シーン. And one for a smile.\nAI demo: page translated from Japanese with Dublyx. #manga"
+  },
+  {
+    "slot": "DUB",
+    "post_at": "2026-12-22T14:36:00+00:00",
+    "video_url": "https://raw.githubusercontent.com/kmol44887-crypto/dublyx-media/main/videos/2026-12-22/dub_dog_six_languages.mp4",
+    "text": "Same dog. Six languages. How does a dog bark in yours? 🐶\nAI demo, real Dublyx dub. Clip: Library of Congress, 1945. #languages"
+  },
+  {
+    "slot": "GENERAL",
+    "post_at": "2026-12-22T14:42:00+00:00",
+    "video_url": "https://raw.githubusercontent.com/kmol44887-crypto/dublyx-media/main/videos/2026-12-22/general_bridge_that_misses.mp4",
+    "text": "Two islands. One bridge. Zero shared words. Guess how the middle goes. 🌉\nAI demo by Dublyx. #animation"
+  },
+  {
+    "slot": "DOCS",
+    "post_at": "2026-12-22T14:54:00+00:00",
+    "video_url": "https://raw.githubusercontent.com/kmol44887-crypto/dublyx-media/main/videos/2026-12-22/docs_one_german_word_train.mp4",
+    "text": "One German word. 63 letters. It needed its own train. 🚂\nFrom a real law, repealed in 2013. AI demo by Dublyx. #german"
   }
 ]
