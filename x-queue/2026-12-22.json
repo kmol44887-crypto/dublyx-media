@@ -78,6 +78,12 @@
     "text": "Two islands. One bridge. Zero shared words. Guess how the middle goes. 🌉\nAI demo by Dublyx. #animation"
   },
   {
+    "slot": "SUBS",
+    "post_at": "2026-12-22T14:48:00+00:00",
+    "video_url": "https://raw.githubusercontent.com/kmol44887-crypto/dublyx-media/main/videos/2026-12-22/subs_words_trapped_in_phone.mp4",
+    "text": "This is where your words go when the viewer's sound is off. 🔇\nAI demo, real Dublyx subtitles. Clip: Library of Congress, 1945. #subtitles"
+  },
+  {
     "slot": "DOCS",
     "post_at": "2026-12-22T14:54:00+00:00",
     "video_url": "https://raw.githubusercontent.com/kmol44887-crypto/dublyx-media/main/videos/2026-12-22/docs_one_german_word_train.mp4",
