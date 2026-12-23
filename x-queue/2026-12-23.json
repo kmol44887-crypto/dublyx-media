@@ -16,5 +16,35 @@
     "post_at": "2026-12-23T04:01:00+00:00",
     "video_url": "https://raw.githubusercontent.com/kmol44887-crypto/dublyx-media/main/videos/2026-12-22/manga_face_never_changes.mp4",
     "text": "This face never moves. Watch what one manga symbol does to it. 💢💧\nAI demo: page translated from Japanese with Dublyx. #manga"
+  },
+  {
+    "slot": "DUB",
+    "post_at": "2026-12-23T14:31:00+00:00",
+    "video_url": "https://raw.githubusercontent.com/kmol44887-crypto/dublyx-media/main/videos/2026-12-23/dub_language_vending_machine.mp4",
+    "text": "In goes a video in English. Out comes the same video in Spanish. Which button would you press? 🎰\nAI demo, real Dublyx dub. Clip: Library of Congress, 1945. #dubbing"
+  },
+  {
+    "slot": "SUBS",
+    "post_at": "2026-12-23T14:37:00+00:00",
+    "video_url": "https://raw.githubusercontent.com/kmol44887-crypto/dublyx-media/main/videos/2026-12-23/subs_who_ate_the_cake.mp4",
+    "text": "One missing slice. Three suspects. The witness only speaks French. 🍰 Did you catch the name before the subtitles?\nAI demo by Dublyx. #subtitles"
+  },
+  {
+    "slot": "MANGA",
+    "post_at": "2026-12-23T14:43:00+00:00",
+    "video_url": "https://raw.githubusercontent.com/kmol44887-crypto/dublyx-media/main/videos/2026-12-23/manga_volume_four.mp4",
+    "text": "Volume 3 ends with a knock at the door. Volume 4 is only in Japanese. Which manga did this to you? 😭\nAI demo by Dublyx, our own drawing. #manga"
+  },
+  {
+    "slot": "DOCS",
+    "post_at": "2026-12-23T14:49:00+00:00",
+    "video_url": "https://raw.githubusercontent.com/kmol44887-crypto/dublyx-media/main/videos/2026-12-23/docs_house_rules_goat.mp4",
+    "text": "The house rules were in Spanish. We didn't read them. Rule 1 was about the goat. 🐐\nAI demo by Dublyx. #travel"
+  },
+  {
+    "slot": "GENERAL",
+    "post_at": "2026-12-23T14:55:00+00:00",
+    "video_url": "https://raw.githubusercontent.com/kmol44887-crypto/dublyx-media/main/videos/2026-12-23/general_four_files_one_secret.mp4",
+    "text": "Four files, four languages, one message. 🎆 How do you say it in your language?\nAI demo by Dublyx. #HappyNewYear"
   }
 ]
