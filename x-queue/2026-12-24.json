@@ -30,6 +30,12 @@
     "text": "I built the chair with a German video. The last part sounded important. 🪑 At which second did you know?\nAI demo by Dublyx. #DIYfail"
   },
   {
+    "slot": "DOCS",
+    "post_at": "2026-12-24T17:31:00+00:00",
+    "video_url": "https://raw.githubusercontent.com/kmol44887-crypto/dublyx-media/main/videos/2026-12-24/docs_airport_board.mp4",
+    "text": "The coffee machine manual was in French. One line was important. ☕ Would you have checked before the first cup?\nAI demo by Dublyx. #coffee"
+  },
+  {
     "slot": "GENERAL",
     "post_at": "2026-12-24T18:31:00+00:00",
     "video_url": "https://raw.githubusercontent.com/kmol44887-crypto/dublyx-media/main/videos/2026-12-24/general_toaster.mp4",
