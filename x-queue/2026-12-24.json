@@ -60,6 +60,12 @@
     "text": "Bread goes in saying BONJOUR. The toast has other plans. 🍞 Which language would you toast first?\nAI demo by Dublyx. #breakfast"
   },
   {
+    "slot": "DUB",
+    "post_at": "2026-12-24T19:31:00+00:00",
+    "video_url": "https://raw.githubusercontent.com/kmol44887-crypto/dublyx-media/main/videos/2026-12-24/dub_side_b.mp4",
+    "text": "Every video has a side B. Flip the record and hear the same scene in Spanish. 🎶 Which language should side C be?\nAI demo, real Dublyx dub. Clip: Library of Congress, 1945. #vinyl"
+  },
+  {
     "slot": "MANGA",
     "post_at": "2026-12-24T20:31:00+00:00",
     "video_url": "https://raw.githubusercontent.com/kmol44887-crypto/dublyx-media/main/videos/2026-12-24/manga_popup_behind_you.mp4",
