@@ -1,8 +1,38 @@
 [
   {
+    "slot": "DUB",
+    "post_at": "2026-12-25T14:30:00+00:00",
+    "text": "A question for creators on Christmas Day:\n\nOne more video, or one more language for the video you already have?\n\nPick one and say why."
+  },
+  {
+    "slot": "SUBS",
+    "post_at": "2026-12-25T15:30:00+00:00",
+    "text": "Family film tonight. Someone is asleep on the sofa. Sound down, subtitles on.\n\nWho is the subtitle person in your house?"
+  },
+  {
     "slot": "GENERAL",
     "post_at": "2026-12-25T17:30:00+00:00",
     "text": "Merry Christmas. Joyeux Noël. Feliz Navidad. Frohe Weihnachten. عيد ميلاد مجيد.\n\nThose are the five languages Dublyx translates into. Which one is missing from your table tonight? 🎄"
+  },
+  {
+    "slot": "DOCS",
+    "post_at": "2026-12-25T18:30:00+00:00",
+    "text": "Somewhere right now, a parent is building a toy with a manual in the wrong language.\n\nStay strong.\n\nWhat's the worst manual you've ever met?"
+  },
+  {
+    "slot": "MANGA",
+    "post_at": "2026-12-25T19:30:00+00:00",
+    "text": "Manga has a sound effect for silence: シーン (shiin).\n\nIt's what a room sounds like after a bad joke.\n\nWhen did you last hear it? #manga"
+  },
+  {
+    "slot": "DUB",
+    "post_at": "2026-12-26T14:30:00+00:00",
+    "text": "Watch a scene dubbed in a language you don't speak. You still know who is angry and who is lying.\n\nThe voice does half the work.\n\nWhich dubbed scene stayed with you?"
+  },
+  {
+    "slot": "SUBS",
+    "post_at": "2026-12-26T15:30:00+00:00",
+    "text": "Be honest.\n\nDo you turn on subtitles even when you speak the language?"
   },
   {
     "slot": "GENERAL",
@@ -10,9 +40,49 @@
     "text": "\"Embarazada\" doesn't mean embarrassed. It means pregnant.\n\nSpanish has ended a lot of conversations this way.\n\nWhich false friend caught you?"
   },
   {
+    "slot": "DOCS",
+    "post_at": "2026-12-26T18:30:00+00:00",
+    "text": "03/04/2027\n\nIn the US it's March 4. In France or Spain it's 3 April.\n\nOne good reason to write the month as a word."
+  },
+  {
+    "slot": "MANGA",
+    "post_at": "2026-12-26T19:30:00+00:00",
+    "text": "Black and white manga, or a full colour webtoon?\n\nPick one and defend it. #manga #webtoon"
+  },
+  {
+    "slot": "DUB",
+    "post_at": "2026-12-27T14:30:00+00:00",
+    "text": "The Spanish version of a line often comes out longer than the English one.\n\nSo a dub has two choices: talk faster, or say less.\n\nWhich would you pick?"
+  },
+  {
+    "slot": "SUBS",
+    "post_at": "2026-12-27T15:30:00+00:00",
+    "text": "A subtitle gets about two lines and a few seconds.\n\nThat's why it often says less than the actor does.\n\nEver heard a joke that the subtitles left out?"
+  },
+  {
     "slot": "GENERAL",
     "post_at": "2026-12-27T17:30:00+00:00",
     "text": "Translate a page into Arabic and the text runs right to left. The numbers inside it still read left to right.\n\nSo check the layout after the words. Dublyx translates Word and PDF files into Arabic, free to start."
+  },
+  {
+    "slot": "DOCS",
+    "post_at": "2026-12-27T18:30:00+00:00",
+    "text": "1.500\n\nIn Germany that's one thousand five hundred. In the US it's one and a half.\n\nSame paper, very different invoice. Read the numbers twice."
+  },
+  {
+    "slot": "MANGA",
+    "post_at": "2026-12-27T19:30:00+00:00",
+    "text": "A racing heart in Japanese: ドキドキ (doki doki)\nIn Korean: 두근두근 (dugeun dugeun)\n\nWhich sound effect do you wish your language had? #manga #manhwa"
+  },
+  {
+    "slot": "DUB",
+    "post_at": "2026-12-28T14:30:00+00:00",
+    "text": "Creators, look at your comments.\n\nWhich language shows up there that your videos don't speak yet?"
+  },
+  {
+    "slot": "SUBS",
+    "post_at": "2026-12-28T15:30:00+00:00",
+    "text": "[music]\n\n[tense music]\n\nOne tells you there is a sound. The other tells you to worry.\n\nWhat's the best caption you've ever read?"
   },
   {
     "slot": "GENERAL",
@@ -20,9 +90,49 @@
     "text": "Subtitles: you hear the real voice.\nDubbing: you watch the picture and read nothing.\n\nInterviews need the first. Cooking videos need the second. What do you pick for films?"
   },
   {
+    "slot": "DOCS",
+    "post_at": "2026-12-28T18:30:00+00:00",
+    "text": "Spanish \"actualmente\" looks like \"actually\".\n\nIt means \"currently\".\n\nOne word can change a whole email. Which one caught you?"
+  },
+  {
+    "slot": "MANGA",
+    "post_at": "2026-12-28T19:30:00+00:00",
+    "text": "You finish the last translated chapter. The next one is out, in a language you can't read.\n\nWait, guess from the pictures, or start learning? #manga"
+  },
+  {
+    "slot": "DUB",
+    "post_at": "2026-12-29T14:30:00+00:00",
+    "text": "English cats say meow. French cats say miaou. Spanish and German cats say miau.\n\nEven the cat gets a new voice.\n\nWhat does the cat say in your language?"
+  },
+  {
+    "slot": "SUBS",
+    "post_at": "2026-12-29T15:30:00+00:00",
+    "text": "French puts a space before the question mark. English doesn't.\n\nVous comprenez ?\n\nA typo to one reader, correct spelling to another."
+  },
+  {
     "slot": "GENERAL",
     "post_at": "2026-12-29T17:30:00+00:00",
     "text": "Manga: right to left.\nWebtoon: top to bottom.\n\nDublyx reads both and puts the translation back in the bubbles.\n\nWhich one do you read more? #manga #webtoon"
+  },
+  {
+    "slot": "DOCS",
+    "post_at": "2026-12-29T18:30:00+00:00",
+    "text": "It's midnight and it's due tomorrow.\n\nWhich would you least like to translate: a lease, a CV or a thesis?"
+  },
+  {
+    "slot": "MANGA",
+    "post_at": "2026-12-29T19:30:00+00:00",
+    "text": "In manga, many sound effects are drawn into the art.\n\nWhen it's translated: redraw them, or leave them and add a small note?\n\nWhich do you prefer? #manga"
+  },
+  {
+    "slot": "DUB",
+    "post_at": "2026-12-30T14:30:00+00:00",
+    "text": "Dub or subs?\n\nOne word. No explaining. Go."
+  },
+  {
+    "slot": "SUBS",
+    "post_at": "2026-12-30T15:30:00+00:00",
+    "text": "Where do you watch with the sound off?\n\nBus, bed, office, or the back of the class?"
   },
   {
     "slot": "GENERAL",
@@ -30,8 +140,38 @@
     "text": "Donaudampfschifffahrtsgesellschaft.\n\nOne German word: Danube steamship company. Now imagine it on a small button in your app.\n\nWhat's the longest word in your language?"
   },
   {
+    "slot": "DOCS",
+    "post_at": "2026-12-30T18:30:00+00:00",
+    "text": "An English letter can end with \"Regards\".\n\nA formal French one can end with a whole sentence of politeness.\n\nHow do you say goodbye on paper in your language?"
+  },
+  {
+    "slot": "MANGA",
+    "post_at": "2026-12-30T19:30:00+00:00",
+    "text": "Which series taught you to read from right to left? #manga"
+  },
+  {
+    "slot": "DUB",
+    "post_at": "2026-12-31T14:30:00+00:00",
+    "text": "Write \"Happy New Year\" in your language below.\n\nDon't say which language it is. Let the others guess."
+  },
+  {
+    "slot": "SUBS",
+    "post_at": "2026-12-31T15:30:00+00:00",
+    "text": "3\n2\n1\n\nThe one line tonight that needs no subtitles.\n\nHappy New Year to everyone who reads the screen."
+  },
+  {
     "slot": "GENERAL",
     "post_at": "2026-12-31T17:30:00+00:00",
     "text": "A small goal for 2027: take one video you already made and publish it in a second language.\n\nNothing new to film. Dublyx can subtitle it or dub it, free to start.\n\nWhich language first?"
+  },
+  {
+    "slot": "DOCS",
+    "post_at": "2026-12-31T18:30:00+00:00",
+    "text": "Last day of the year, two folders:\n\n1. Documents I need\n2. Documents I never understood\n\nWhich one is bigger?"
+  },
+  {
+    "slot": "MANGA",
+    "post_at": "2026-12-31T19:30:00+00:00",
+    "text": "Last chapter of 2026.\n\nWhat did you read this year that more people should know about? #manga #manhwa #manhua"
   }
 ]
