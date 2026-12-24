@@ -36,6 +36,12 @@
     "text": "I built the chair with a German video. The last part sounded important. 🪑 At which second did you know?\nAI demo by Dublyx. #DIYfail"
   },
   {
+    "slot": "DUB",
+    "post_at": "2026-12-24T16:55:00+00:00",
+    "video_url": "https://raw.githubusercontent.com/kmol44887-crypto/dublyx-media/main/videos/2026-12-24/dub_bad_joke.mp4",
+    "text": "Same joke, two crowds. The first one threw a tomato. 🍅 What is the worst joke you know?\nAI demo by Dublyx. #jokes"
+  },
+  {
     "slot": "DOCS",
     "post_at": "2026-12-24T17:31:00+00:00",
     "video_url": "https://raw.githubusercontent.com/kmol44887-crypto/dublyx-media/main/videos/2026-12-24/docs_airport_board.mp4",
