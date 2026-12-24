@@ -96,6 +96,12 @@
     "text": "Bread goes in saying BONJOUR. The toast has other plans. 🍞 Which language would you toast first?\nAI demo by Dublyx. #breakfast"
   },
   {
+    "slot": "SUBS",
+    "post_at": "2026-12-24T18:55:00+00:00",
+    "video_url": "https://raw.githubusercontent.com/kmol44887-crypto/dublyx-media/main/videos/2026-12-24/subs_cheese_forecast.mp4",
+    "text": "The forecast was in French, so I packed a picnic. 🧀 What would you bring to a cheese storm?\nAI demo by Dublyx. #cheese"
+  },
+  {
     "slot": "DUB",
     "post_at": "2026-12-24T19:31:00+00:00",
     "video_url": "https://raw.githubusercontent.com/kmol44887-crypto/dublyx-media/main/videos/2026-12-24/dub_side_b.mp4",
