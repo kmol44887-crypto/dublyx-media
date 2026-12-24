@@ -52,5 +52,11 @@
     "post_at": "2026-12-24T20:31:00+00:00",
     "video_url": "https://raw.githubusercontent.com/kmol44887-crypto/dublyx-media/main/videos/2026-12-24/manga_popup_behind_you.mp4",
     "text": "The cat is screaming something in Japanese. The bunny keeps reading. 🐰 Can you read it before the bubble turns?\nAI demo by Dublyx, our own drawings. #manga"
+  },
+  {
+    "slot": "SUBS",
+    "post_at": "2026-12-24T21:31:00+00:00",
+    "video_url": "https://raw.githubusercontent.com/kmol44887-crypto/dublyx-media/main/videos/2026-12-24/subs_ducks_disagree.mp4",
+    "text": "An English duck says quack. A French duck says coin coin. 🦆 What does a duck say in your language?\nAI demo by Dublyx. #languages"
   }
 ]
