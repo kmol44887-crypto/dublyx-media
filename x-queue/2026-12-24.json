@@ -18,10 +18,22 @@
     "text": "A whole recording studio hides inside this old TV. 📺 Wait until it packs itself away.\nAI demo, real Dublyx dub. Clip: Library of Congress, 1945. #miniature"
   },
   {
+    "slot": "DOCS",
+    "post_at": "2026-12-24T13:45:00+00:00",
+    "image_url": "https://raw.githubusercontent.com/kmol44887-crypto/dublyx-media/main/images/2026-12-24/docs.png",
+    "text": "Translate a Word document from English to Spanish and keep the headings and bullets in place. Upload the .docx and download the translated file. This before and after is a real Dublyx result. AI demo. Start free, no card needed."
+  },
+  {
     "slot": "DUB",
     "post_at": "2026-12-24T14:31:00+00:00",
     "video_url": "https://raw.githubusercontent.com/kmol44887-crypto/dublyx-media/main/videos/2026-12-24/dub_domino_hello.mp4",
     "text": "1,364 dominoes stand up as HELLO. See what they say when they land. 👋 How do you say hello?\nAI demo by Dublyx. #dominoes"
+  },
+  {
+    "slot": "SUBS",
+    "post_at": "2026-12-24T15:25:00+00:00",
+    "image_url": "https://raw.githubusercontent.com/kmol44887-crypto/dublyx-media/main/images/2026-12-24/subs.png",
+    "text": "Add Spanish subtitles to an English video: upload it, choose Spanish and get the video back with translated subtitles on it. Handy for recipes, tutorials and courses. Drawn example, AI demo. Start free, no card needed."
   },
   {
     "slot": "MANGA",
@@ -42,16 +54,40 @@
     "text": "I built the chair with a German video. The last part sounded important. 🪑 At which second did you know?\nAI demo by Dublyx. #DIYfail"
   },
   {
+    "slot": "MANGA",
+    "post_at": "2026-12-24T16:45:00+00:00",
+    "image_url": "https://raw.githubusercontent.com/kmol44887-crypto/dublyx-media/main/images/2026-12-24/manga.png",
+    "text": "Want to read a manga page that is only in Japanese? Upload the page image and get it back with the text translated inside the bubbles. This before and after is a real Dublyx result on our own drawn page. AI demo. Start free, no card needed."
+  },
+  {
     "slot": "DUB",
     "post_at": "2026-12-24T16:55:00+00:00",
     "video_url": "https://raw.githubusercontent.com/kmol44887-crypto/dublyx-media/main/videos/2026-12-24/dub_bad_joke.mp4",
     "text": "Same joke, two crowds. The first one threw a tomato. 🍅 What is the worst joke you know?\nAI demo by Dublyx. #jokes"
   },
   {
+    "slot": "GENERAL",
+    "post_at": "2026-12-24T17:15:00+00:00",
+    "image_url": "https://raw.githubusercontent.com/kmol44887-crypto/dublyx-media/main/images/2026-12-24/general.png",
+    "text": "Translate files online without switching tools: subtitle or dub a video, translate audio, a manga page or a document. Into Arabic, English, French, Spanish and German. AI demo. Start free, no card needed."
+  },
+  {
     "slot": "DOCS",
     "post_at": "2026-12-24T17:31:00+00:00",
     "video_url": "https://raw.githubusercontent.com/kmol44887-crypto/dublyx-media/main/videos/2026-12-24/docs_airport_board.mp4",
     "text": "The coffee machine manual was in French. One line was important. ☕ Would you have checked before the first cup?\nAI demo by Dublyx. #coffee"
+  },
+  {
+    "slot": "MANGA",
+    "post_at": "2026-12-24T17:55:00+00:00",
+    "video_url": "https://raw.githubusercontent.com/kmol44887-crypto/dublyx-media/main/videos/2026-12-24/manga_noodle_kick.mp4",
+    "text": "The hero shouts his attack in Chinese. The villain just stands there. 🍜 What would you name your attack?\nAI demo by Dublyx, our own drawings. #manhua"
+  },
+  {
+    "slot": "DUB",
+    "post_at": "2026-12-24T18:15:00+00:00",
+    "image_url": "https://raw.githubusercontent.com/kmol44887-crypto/dublyx-media/main/images/2026-12-24/dub.png",
+    "text": "Translate a video to Spanish with a new voice track: upload it, choose a voice and get the dubbed video back. Made for creators who want Spanish-speaking viewers. Drawn example, AI demo. Start free, no card needed."
   },
   {
     "slot": "GENERAL",
@@ -76,35 +112,5 @@
     "post_at": "2026-12-24T21:31:00+00:00",
     "video_url": "https://raw.githubusercontent.com/kmol44887-crypto/dublyx-media/main/videos/2026-12-24/subs_ducks_disagree.mp4",
     "text": "An English duck says quack. A French duck says coin coin. 🦆 What does a duck say in your language?\nAI demo by Dublyx. #languages"
-  },
-  {
-    "slot": "DOCS",
-    "post_at": "2026-12-24T13:45:00+00:00",
-    "image_url": "https://raw.githubusercontent.com/kmol44887-crypto/dublyx-media/main/images/2026-12-24/docs.png",
-    "text": "Translate a Word document from English to Spanish and keep the headings and bullets in place. Upload the .docx and download the translated file. This before and after is a real Dublyx result. AI demo. Start free, no card needed."
-  },
-  {
-    "slot": "SUBS",
-    "post_at": "2026-12-24T15:25:00+00:00",
-    "image_url": "https://raw.githubusercontent.com/kmol44887-crypto/dublyx-media/main/images/2026-12-24/subs.png",
-    "text": "Add Spanish subtitles to an English video: upload it, choose Spanish and get the video back with translated subtitles on it. Handy for recipes, tutorials and courses. Drawn example, AI demo. Start free, no card needed."
-  },
-  {
-    "slot": "MANGA",
-    "post_at": "2026-12-24T16:45:00+00:00",
-    "image_url": "https://raw.githubusercontent.com/kmol44887-crypto/dublyx-media/main/images/2026-12-24/manga.png",
-    "text": "Want to read a manga page that is only in Japanese? Upload the page image and get it back with the text translated inside the bubbles. This before and after is a real Dublyx result on our own drawn page. AI demo. Start free, no card needed."
-  },
-  {
-    "slot": "GENERAL",
-    "post_at": "2026-12-24T17:15:00+00:00",
-    "image_url": "https://raw.githubusercontent.com/kmol44887-crypto/dublyx-media/main/images/2026-12-24/general.png",
-    "text": "Translate files online without switching tools: subtitle or dub a video, translate audio, a manga page or a document. Into Arabic, English, French, Spanish and German. AI demo. Start free, no card needed."
-  },
-  {
-    "slot": "DUB",
-    "post_at": "2026-12-24T18:15:00+00:00",
-    "image_url": "https://raw.githubusercontent.com/kmol44887-crypto/dublyx-media/main/images/2026-12-24/dub.png",
-    "text": "Translate a video to Spanish with a new voice track: upload it, choose a voice and get the dubbed video back. Made for creators who want Spanish-speaking viewers. Drawn example, AI demo. Start free, no card needed."
   }
 ]
