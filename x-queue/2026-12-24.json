@@ -18,16 +18,34 @@
     "text": "A whole recording studio hides inside this old TV. 📺 Wait until it packs itself away.\nAI demo, real Dublyx dub. Clip: Library of Congress, 1945. #miniature"
   },
   {
+    "slot": "DUB",
+    "post_at": "2026-12-24T14:31:00+00:00",
+    "video_url": "https://raw.githubusercontent.com/kmol44887-crypto/dublyx-media/main/videos/2026-12-24/dub_domino_hello.mp4",
+    "text": "1,364 dominoes stand up as HELLO. See what they say when they land. 👋 How do you say hello?\nAI demo by Dublyx. #dominoes"
+  },
+  {
     "slot": "MANGA",
     "post_at": "2026-12-24T15:31:00+00:00",
     "video_url": "https://raw.githubusercontent.com/kmol44887-crypto/dublyx-media/main/videos/2026-12-24/manga_webtoon_stairs.mp4",
     "text": "This Korean webtoon is so long it needs a staircase. 🐯 Watch the bubbles change on the way down. Did the tiger deserve the bun?\nAI demo by Dublyx, our own drawing. #webtoon"
   },
   {
+    "slot": "GENERAL",
+    "post_at": "2026-12-24T15:55:00+00:00",
+    "video_url": "https://raw.githubusercontent.com/kmol44887-crypto/dublyx-media/main/videos/2026-12-24/general_octopus.mp4",
+    "text": "Eight tools, eight arms, one very bad knot. 🐙 What would you do with seven free arms?\nAI demo by Dublyx. #octopus"
+  },
+  {
     "slot": "SUBS",
     "post_at": "2026-12-24T16:31:00+00:00",
     "video_url": "https://raw.githubusercontent.com/kmol44887-crypto/dublyx-media/main/videos/2026-12-24/subs_chair_warned_you.mp4",
     "text": "I built the chair with a German video. The last part sounded important. 🪑 At which second did you know?\nAI demo by Dublyx. #DIYfail"
+  },
+  {
+    "slot": "DUB",
+    "post_at": "2026-12-24T16:55:00+00:00",
+    "video_url": "https://raw.githubusercontent.com/kmol44887-crypto/dublyx-media/main/videos/2026-12-24/dub_bad_joke.mp4",
+    "text": "Same joke, two crowds. The first one threw a tomato. 🍅 What is the worst joke you know?\nAI demo by Dublyx. #jokes"
   },
   {
     "slot": "DOCS",
@@ -42,9 +60,21 @@
     "text": "Bread goes in saying BONJOUR. The toast has other plans. 🍞 Which language would you toast first?\nAI demo by Dublyx. #breakfast"
   },
   {
+    "slot": "DUB",
+    "post_at": "2026-12-24T19:31:00+00:00",
+    "video_url": "https://raw.githubusercontent.com/kmol44887-crypto/dublyx-media/main/videos/2026-12-24/dub_side_b.mp4",
+    "text": "Every video has a side B. Flip the record and hear the same scene in Spanish. 🎶 Which language should side C be?\nAI demo, real Dublyx dub. Clip: Library of Congress, 1945. #vinyl"
+  },
+  {
     "slot": "MANGA",
     "post_at": "2026-12-24T20:31:00+00:00",
     "video_url": "https://raw.githubusercontent.com/kmol44887-crypto/dublyx-media/main/videos/2026-12-24/manga_popup_behind_you.mp4",
     "text": "The cat is screaming something in Japanese. The bunny keeps reading. 🐰 Can you read it before the bubble turns?\nAI demo by Dublyx, our own drawings. #manga"
+  },
+  {
+    "slot": "SUBS",
+    "post_at": "2026-12-24T21:31:00+00:00",
+    "video_url": "https://raw.githubusercontent.com/kmol44887-crypto/dublyx-media/main/videos/2026-12-24/subs_ducks_disagree.mp4",
+    "text": "An English duck says quack. A French duck says coin coin. 🦆 What does a duck say in your language?\nAI demo by Dublyx. #languages"
   }
 ]
