@@ -1,0 +1,32 @@
+[
+ {
+  "slot": "DUB",
+  "post_at": "2026-12-27T16:45:00+00:00",
+  "image_url": "https://raw.githubusercontent.com/kmol44887-crypto/dublyx-media/main/images/2026-12-27/dub.png",
+  "text": "Dub a video into Arabic with AI. Upload a video, pick Arabic and download the same video with an Arabic voice. Drawn example, AI demo. Start free, no card needed."
+ },
+ {
+  "slot": "SUBS",
+  "post_at": "2026-12-27T18:15:00+00:00",
+  "image_url": "https://raw.githubusercontent.com/kmol44887-crypto/dublyx-media/main/images/2026-12-27/subs.png",
+  "text": "Add German subtitles to a video. Upload a video, choose German and get it back with German subtitles, or download them as an SRT file. Drawn example, AI demo. Start free, no card needed."
+ },
+ {
+  "slot": "GENERAL",
+  "post_at": "2026-12-27T20:00:00+00:00",
+  "image_url": "https://raw.githubusercontent.com/kmol44887-crypto/dublyx-media/main/images/2026-12-27/general.png",
+  "text": "Translate a video into French online. Upload a video, choose French and get it dubbed or subtitled in French, all in one place. Drawn example, AI demo. Start free, no card needed."
+ },
+ {
+  "slot": "DOCS",
+  "post_at": "2026-12-27T21:00:00+00:00",
+  "image_url": "https://raw.githubusercontent.com/kmol44887-crypto/dublyx-media/main/images/2026-12-27/docs.png",
+  "text": "Translate a Word document to French. Upload a .docx file, choose French and download it translated, with the headings and tables kept. Drawn example, AI demo. Start free, no card needed."
+ },
+ {
+  "slot": "MANGA",
+  "post_at": "2026-12-27T22:00:00+00:00",
+  "image_url": "https://raw.githubusercontent.com/kmol44887-crypto/dublyx-media/main/images/2026-12-27/manga.png",
+  "text": "Translate Japanese manga to French. Upload a Japanese manga page and get it back with French text inside the bubbles and the art untouched. Drawn example, AI demo. Start free, no card needed."
+ }
+]
