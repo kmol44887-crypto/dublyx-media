@@ -1,0 +1,32 @@
+[
+ {
+  "slot": "DUB",
+  "post_at": "2026-12-29T16:45:00+00:00",
+  "image_url": "https://raw.githubusercontent.com/kmol44887-crypto/dublyx-media/main/images/2026-12-29/dub.png",
+  "text": "Dub a French video into English. Upload a video in French, pick English and download the same video with an English voice. Drawn example, AI demo. Start free, no card needed."
+ },
+ {
+  "slot": "SUBS",
+  "post_at": "2026-12-29T18:15:00+00:00",
+  "image_url": "https://raw.githubusercontent.com/kmol44887-crypto/dublyx-media/main/images/2026-12-29/subs.png",
+  "text": "Add Spanish subtitles to a video. Upload your video, choose Spanish and get it back with Spanish subtitles on it, or download them as an SRT file. Drawn example, AI demo. Start free, no card needed."
+ },
+ {
+  "slot": "GENERAL",
+  "post_at": "2026-12-29T20:00:00+00:00",
+  "image_url": "https://raw.githubusercontent.com/kmol44887-crypto/dublyx-media/main/images/2026-12-29/general.png",
+  "text": "Dub a training video into German. Upload a training video in English, choose German and download it with a German voice, or with German subtitles. Drawn example, AI demo. Start free, no card needed."
+ },
+ {
+  "slot": "DOCS",
+  "post_at": "2026-12-29T21:00:00+00:00",
+  "image_url": "https://raw.githubusercontent.com/kmol44887-crypto/dublyx-media/main/images/2026-12-29/docs.png",
+  "text": "Translate a PDF to Spanish. Upload a PDF, choose Spanish and download it translated, with the same layout. Drawn example, AI demo. Start free, no card needed."
+ },
+ {
+  "slot": "MANGA",
+  "post_at": "2026-12-29T22:00:00+00:00",
+  "image_url": "https://raw.githubusercontent.com/kmol44887-crypto/dublyx-media/main/images/2026-12-29/manga.png",
+  "text": "Translate a Korean webtoon to English. Upload a Korean webtoon strip and get it back with English text inside the bubbles and the art untouched. Drawn example, AI demo. Start free, no card needed."
+ }
+]
